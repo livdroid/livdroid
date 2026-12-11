@@ -5,9 +5,9 @@
 │         ( o.o )   hi, i'm liv     │
 │          > ^ <                    │
 │                                   │
-│   mood     ♥ ♥ ♥ ♥ ♡              │
-│   coffee   ▰▰▰▰▰▰▰▱               │
-│   bugs     ▰▰▱▱▱▱▱▱               │
+│   mood     <3 <3 <3 <3 </3        │
+│   coffee   [#######-]             │
+│   bugs     [##-------]            │
 │                                   │
 │   eats     kotlin, swift, dart    │
 │   grew     android → flutter      │
