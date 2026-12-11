@@ -22,3 +22,5 @@
 │                                   │
 ╰───────────────────────────────────╯
 ```
+
+**Senior mobile engineer. I design, build and ship apps end to end.**
